@@ -7,6 +7,8 @@
 
 ![](https://github.com/Angga6699/Tugas-4/blob/main/Screenshot%20(81).png)
 
+![](https://github.com/Angga6699/Tugas-4/blob/main/Screenshot%20(107).png)
+
 ### Python
 
 ![](https://github.com/Angga6699/Tugas-4/blob/main/Screenshot%20(93).png)
@@ -17,3 +19,4 @@
 
 ![](https://github.com/Angga6699/Tugas-4/blob/main/Screenshot%20(85).png)
 
+![](https://github.com/Angga6699/Tugas-4/blob/main/Screenshot%20(101).png)
